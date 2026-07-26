@@ -1,16 +1,134 @@
-card.style.display="block";
-mulaiTyping();
-},500);
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Permintaan Maaf ❤️</title>
 
-};const text=`Kamuuu lagiii adaa masalaaaa yaaa? 🥺
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
 
-Ceritaaa samaaaa Lupiiii sayanggg dapapaaaa... 🤍
+body{
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    font-family:Arial,sans-serif;
+}.card{
+    width:90%;
+    max-width:420px;
+    background:white;
+    border-radius:25px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+    animation:muncul 1s;
+}
+
+@keyframes muncul{
+    from{
+        opacity:0;
+        transform:scale(.8);
+    }
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+h1{
+    color:#ff4f81;
+    margin-bottom:15px;
+}
+
+#typing{
+    min-height:240px;
+    line-height:1.8;
+    color:#444;
+    white-space:pre-line;
+    font-size:17px;
+}
+
+button{
+    padding:12px 20px;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    margin:8px;
+    font-size:16px;
+    transition:.3s;
+}
+
+#yes{
+    background:#ff4f81;
+    color:white;
+}
+
+#hug{
+    background:#66b3ff;
+    color:white;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+#akhir{
+    margin-top:20px;
+    font-weight:bold;
+    color:#ff4f81;
+}
+
+.heart{
+    position:fixed;
+    bottom:-20px;
+    animation:love 5s linear forwards;
+    pointer-events:none;
+}
+
+@keyframes love{
+    from{
+        transform:translateY(0) scale(.5);
+        opacity:1;
+    }
+    to{
+        transform:translateY(-110vh) scale(1.5);
+        opacity:0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>🥹 Buat Princess 🤍</h1>
+
+<div id="typing"></div>
+
+<button id="yes">🤍 Aku Maafin Lupiii</button>
+
+<button id="hug">🫂 Peluk Lupiii</button>
+
+<div id="akhir"></div>
+
+</div>
+
+<script>const text=`Kamuuu lagiii adaa masalaaaa yaaa? 🥺
+
+Ceritaaa samaaaa Lupiiii sayanggg dapapaaaa...
 
 Sansss ajaaa heheheee...
 
 Tapiii kaloo belummm mauuu ceritaa jugaaa dapapaaaa...
 
-Lupiii nggaa maksaaa kokkk. 🫶
+Lupiii nggaa maksaaa kokkk. 🤍
 
 Akuu adaa salaaa yaaa samaa kamuuu? Hehehehee...
 
@@ -30,7 +148,7 @@ Udaaa kangennn bangett hehehehee...
 
 Kamuuu jangann lupaaa makann yaaa 🍚
 
-Minumm obattt yaaa 💊
+Samaa minumm obattt yaaa 💊
 
 Istirahattt yangg cukupp yaaa 😴
 
@@ -60,49 +178,47 @@ setTimeout(mulaiTyping,45);
 
 }
 
+mulaiTyping();
+
 function hujanLove(){
 
-let love=document.createElement("div");
+const h=document.createElement("div");
 
-love.className="heart";
+h.className="heart";
 
-love.innerHTML=["❤️","🤍","💙","✨","🥹"][Math.floor(Math.random()*5)];
+h.innerHTML=["❤️","🤍","💙","✨","🥹"][Math.floor(Math.random()*5)];
 
-love.style.left=Math.random()*100+"vw";
+h.style.left=Math.random()*100+"vw";
 
-love.style.animationDuration=(3+Math.random()*3)+"s";
+h.style.fontSize=(20+Math.random()*20)+"px";
 
-document.body.appendChild(love);
+document.body.appendChild(h);
 
 setTimeout(()=>{
 
-love.remove();
+h.remove();
 
-},6000);
+},5000);
 
 }
 
-setInterval(hujanLove,350);
-
-document.getElementById("yes").onclick=function(){
+setInterval(hujanLove,400);document.getElementById("yes").onclick=function(){
 
 document.getElementById("akhir").innerHTML=
-
-"🥹🤍 Makasihhh Sayanggg udah maafinnn Lupiiii... Loveee Youuu Moreeee Princessssss ❤️";
+"🥹🤍 Makasihhh Sayanggg udah maafinnn Lupiiii... Lupiii janjiii bakal jadi lebih baikkk lagiii. ❤️";
 
 for(let i=0;i<100;i++){
 
-setTimeout(hujanLove,i*20);
+setTimeout(hujanLove,i*25);
 
 }
 
-};
+}
 
 document.getElementById("hug").onclick=function(){
 
 document.getElementById("akhir").innerHTML=
-
-"🫂 Lupiiii pelukkk kamuuu yang erattt... Semogaaa semuaa beban kamuuu hilanggg yaaa sayanggg... ❤️";
+"🫂🤍 Lupiiii pelukkk erattt kamuuu... Semogaaa semuaa beban kamuuu hilanggg yaaa sayanggg... Loveee Youuu Moreeee Princessssss ❤️";
 
 for(let i=0;i<150;i++){
 
@@ -110,7 +226,7 @@ setTimeout(hujanLove,i*15);
 
 }
 
-};
+}
 
 </script>
 
