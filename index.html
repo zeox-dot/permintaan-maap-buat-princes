@@ -1,0 +1,118 @@
+card.style.display="block";
+mulaiTyping();
+},500);
+
+};const text=`Kamuuu lagiii adaa masalaaaa yaaa? 🥺
+
+Ceritaaa samaaaa Lupiiii sayanggg dapapaaaa... 🤍
+
+Sansss ajaaa heheheee...
+
+Tapiii kaloo belummm mauuu ceritaa jugaaa dapapaaaa...
+
+Lupiii nggaa maksaaa kokkk. 🫶
+
+Akuu adaa salaaa yaaa samaa kamuuu? Hehehehee...
+
+Nggaa mungkinnn nggaa adaa siii...
+
+Pastiii adaa banyaaakkk malaaa... 🥺
+
+Lupiii mintaa maapp atass semuaa kesalahannn Lupiiii...
+
+Kaloo kamuu mauuu sendiriaaann jugaaa dapapaaaa...
+
+Lupiii nggaaa gangguu kamuuu kokkk...
+
+Lupiii usahainn secepattnyaaa temuinn kamuu lagiii...
+
+Udaaa kangennn bangett hehehehee...
+
+Kamuuu jangann lupaaa makann yaaa 🍚
+
+Minumm obattt yaaa 💊
+
+Istirahattt yangg cukupp yaaa 😴
+
+Jangannn kenaaa anginn kelamaannn...
+
+Nantiiii dedekkk masukk anginnnn 🥺
+
+Akuu sayanggg samaaa kamuuu ❤️
+
+Sorryyy yaaa sayanggg atass semuaa kesalahannnn akuuu...
+
+Loveee Youuu Moreeee Princessssssss 👑❤️`;
+
+let i=0;
+
+function mulaiTyping(){
+
+if(i<text.length){
+
+document.getElementById("typing").innerHTML+=text.charAt(i);
+
+i++;
+
+setTimeout(mulaiTyping,45);
+
+}
+
+}
+
+function hujanLove(){
+
+let love=document.createElement("div");
+
+love.className="heart";
+
+love.innerHTML=["❤️","🤍","💙","✨","🥹"][Math.floor(Math.random()*5)];
+
+love.style.left=Math.random()*100+"vw";
+
+love.style.animationDuration=(3+Math.random()*3)+"s";
+
+document.body.appendChild(love);
+
+setTimeout(()=>{
+
+love.remove();
+
+},6000);
+
+}
+
+setInterval(hujanLove,350);
+
+document.getElementById("yes").onclick=function(){
+
+document.getElementById("akhir").innerHTML=
+
+"🥹🤍 Makasihhh Sayanggg udah maafinnn Lupiiii... Loveee Youuu Moreeee Princessssss ❤️";
+
+for(let i=0;i<100;i++){
+
+setTimeout(hujanLove,i*20);
+
+}
+
+};
+
+document.getElementById("hug").onclick=function(){
+
+document.getElementById("akhir").innerHTML=
+
+"🫂 Lupiiii pelukkk kamuuu yang erattt... Semogaaa semuaa beban kamuuu hilanggg yaaa sayanggg... ❤️";
+
+for(let i=0;i<150;i++){
+
+setTimeout(hujanLove,i*15);
+
+}
+
+};
+
+</script>
+
+</body>
+</html>
